@@ -1,0 +1,26 @@
+{
+    "strategy_name": "稳健增长策略",
+    "description": "适用于风险偏好中等的投资者，追求长期稳健回报",
+    "allocation": {
+        "股票": 60,
+        "债券": 25,
+        "现金": 10,
+        "其他": 5
+    },
+    "stock_sectors": [
+        {"name": "科技", "weight": 30, "reason": "长期增长潜力"},
+        {"name": "消费", "weight": 25, "reason": "防御性强"},
+        {"name": "医药", "weight": 20, "reason": "老龄化趋势"},
+        {"name": "金融", "weight": 15, "reason": "估值合理"},
+        {"name": "新能源", "weight": 10, "reason": "政策支持"}
+    ],
+    "risk_profile": {
+        "risk_level": "中等",
+        "expected_return": "8%-12%",
+        "max_drawdown": "15%-20%"
+    },
+    "rebalancing": {
+        "frequency": "季度",
+        "tolerance": 5
+    }
+}

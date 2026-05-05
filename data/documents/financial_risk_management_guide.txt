@@ -1,0 +1,137 @@
+Financial Risk Management Guide 2024
+
+PART 1: Market Risk Management
+
+1.1 Definition
+Market risk refers to the risk of losses in positions arising from movements in market variables like prices and volatility.
+
+1.2 Types of Market Risk
+- Equity Risk: Stock price fluctuations
+- Interest Rate Risk: Changes in interest rates
+- Currency Risk: Exchange rate movements
+- Commodity Risk: Commodity price changes
+- Volatility Risk: Changes in implied volatility
+
+1.3 Measurement Methods
+1. Value at Risk (VaR)
+   - Historical VaR
+   - Parametric VaR
+   - Monte Carlo VaR
+   - Confidence Level: 95% or 99%
+   - Holding Period: 1 day or 10 days
+
+2. Stress Testing
+   - Historical Scenarios
+   - Hypothetical Scenarios
+   - Reverse Stress Tests
+
+3. Sensitivity Analysis
+   - Greeks: Delta, Gamma, Vega, Theta
+   - Duration and Convexity
+   - Beta Analysis
+
+1.4 Risk Limits
+- Position Limits
+- VaR Limits
+- Loss Limits
+- Concentration Limits
+
+PART 2: Credit Risk Management
+
+2.1 Definition
+Credit risk is the possibility of losses due to borrower's default or credit quality deterioration.
+
+2.2 Credit Risk Components
+- Probability of Default (PD)
+- Loss Given Default (LGD)
+- Exposure at Default (EAD)
+- Expected Loss = PD × LGD × EAD
+
+2.3 Credit Assessment
+1. Internal Rating
+2. External Rating
+3. Credit Scoring Models
+4. Financial Ratio Analysis
+
+2.4 Credit Risk Mitigation
+1. Collateral
+2. Guarantees
+3. Credit Derivatives
+4. Netting Agreements
+5. Credit Insurance
+
+PART 3: Operational Risk Management
+
+3.1 Definition
+Operational risk is the risk of loss resulting from inadequate or failed internal processes, people, and systems.
+
+3.2 Categories
+- Process Risk
+- People Risk
+- System Risk
+- External Risk
+- Legal Risk
+
+3.3 Management Framework
+1. Risk Identification
+2. Risk Assessment
+3. Risk Mitigation
+4. Risk Monitoring
+5. Risk Reporting
+
+3.4 Controls
+- Preventive Controls
+- Detective Controls
+- Corrective Controls
+- Key Risk Indicators (KRIs)
+
+PART 4: Liquidity Risk Management
+
+4.1 Definition
+Liquidity risk is the risk that an entity will not be able to meet its short-term obligations.
+
+4.2 Types
+- Funding Liquidity Risk
+- Market Liquidity Risk
+- Asset Liquidity Risk
+
+4.3 Metrics
+- Liquidity Coverage Ratio (LCR)
+- Net Stable Funding Ratio (NSFR)
+- Quick Ratio
+- Current Ratio
+- Cash Conversion Cycle
+
+4.4 Management Strategies
+1. Asset-Liability Management
+2. Contingency Funding Plans
+3. Stress Testing
+4. Diversified Funding Sources
+5. Liquid Asset Buffers
+
+PART 5: Enterprise Risk Management (ERM)
+
+5.1 Framework
+1. Governance and Culture
+2. Strategy and Objective Setting
+3. Performance Assessment
+4. Review and Revision
+5. Information and Communication
+
+5.2 Risk Appetite
+- Qualitative Statements
+- Quantitative Metrics
+- Risk Limits
+- Tolerance Levels
+
+5.3 Three Lines of Defense
+1. Business Management
+2. Risk Management and Compliance
+3. Internal Audit
+
+5.4 Key Components
+- Risk Identification
+- Risk Assessment
+- Risk Response
+- Risk Monitoring
+- Risk Reporting

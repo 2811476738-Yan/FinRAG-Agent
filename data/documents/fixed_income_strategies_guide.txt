@@ -1,0 +1,136 @@
+Fixed Income Investment Strategies Guide
+
+Chapter 1: Bond Fundamentals
+
+1.1 What are Bonds?
+A bond is a fixed-income instrument representing a loan made by an investor to a borrower, typically corporate or governmental.
+
+1.2 Key Bond Characteristics
+- Face Value (Par Value)
+- Coupon Rate
+- Maturity Date
+- Yield to Maturity
+- Current Yield
+- Duration
+
+1.3 Types of Bonds
+1. Government Bonds
+   - Treasury Bonds
+   - Municipal Bonds
+   - Agency Bonds
+
+2. Corporate Bonds
+   - Investment Grade
+   - High Yield
+   - Convertible Bonds
+
+3. International Bonds
+   - Sovereign Bonds
+   - Foreign Corporate Bonds
+
+Chapter 2: Yield Analysis
+
+2.1 Yield Measures
+- Current Yield = Annual Coupon / Current Price
+- Simple Yield = (Coupon + (FV - PV) / Years) / PV
+- Yield to Maturity (YTM)
+- Yield to Call (YTC)
+- Yield to Worst (YTW)
+
+2.2 Term Structure
+- Normal Yield Curve (Upward Sloping)
+- Inverted Yield Curve (Downward Sloping)
+- Flat Yield Curve
+- Butterfly Spread
+
+2.3 Factors Affecting Yield
+- Interest Rate Changes
+- Credit Quality
+- Liquidity
+- Inflation Expectations
+- Economic Growth
+
+Chapter 3: Duration and Convexity
+
+3.1 Duration Concepts
+- Macaulay Duration
+- Modified Duration
+- Effective Duration
+- Key Rate Duration
+
+3.2 Duration Applications
+- Immunization Strategy
+- Asset-Liability Matching
+- Interest Rate Risk Measurement
+
+3.3 Convexity
+- Measures curvature of bond price-yield relationship
+- Positive Convexity: Price increases more than decrease
+- Negative Convexity: Price decreases more than increase
+
+Chapter 4: Credit Analysis
+
+4.1 Credit Ratings
+- Investment Grade: AAA to BBB-
+- Speculative Grade: BB+ to D
+- Rating Agencies: Moody's, S&P, Fitch
+
+4.2 Credit Spreads
+- Nominal Spread
+- Zero-Volatility Spread (Z-Spread)
+- Option-Adjusted Spread (OAS)
+
+4.3 Credit Risk Assessment
+1. Industry Analysis
+2. Company Analysis
+3. Financial Statement Analysis
+4. Management Quality
+5. Covenant Analysis
+
+Chapter 5: Investment Strategies
+
+5.1 Buy and Hold
+- Objectives: Income, Capital Preservation
+- Suitable for: Long-term investors
+- Advantages: Low transaction costs, simple
+
+5.2 Duration Management
+- Active duration changes based on interest rate outlook
+- Bull Steepener: Extend duration
+- Bear Flattener: Shorten duration
+
+5.3 Sector Rotation
+- Rotate between sectors based on economic cycle
+- Overweight: Cyclicals in expansion
+- Overweight: Defensives in recession
+
+5.4 Credit Quality Strategies
+- Credit Upgrade: Buy bonds with improving credit
+- Credit Downgrade: Avoid or short deteriorating credit
+- High Yield: Diversified high yield exposure
+
+5.5 Structured Products
+- Mortgage-Backed Securities (MBS)
+- Asset-Backed Securities (ABS)
+- Collateralized Debt Obligations (CDOs)
+- Credit Default Swaps (CDS)
+
+Chapter 6: Portfolio Construction
+
+6.1 Asset Allocation
+- Duration matching
+- Sector diversification
+- Credit quality allocation
+- Geographic diversification
+
+6.2 Risk Management
+- Position limits
+- Stop-loss orders
+- Hedging strategies
+- Stress testing
+
+6.3 Performance Evaluation
+- Total Return
+- Risk-Adjusted Return
+- Benchmark Comparison
+- Attribution Analysis

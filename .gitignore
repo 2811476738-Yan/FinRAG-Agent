@@ -1,0 +1,37 @@
+# 运行日志（会持续增长，勿用网页上传进仓库；用 Git 命令行 + 本文件忽略）
+app.log
+**/app.log
+logs/
+*.log
+
+# 环境与密钥
+.env
+.env.*
+!.env.example
+
+# Python（含各子目录里的 __pycache__ / .pyc，不要提交）
+**/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# 本地下载的模型与向量索引（体积大，用脚本按需拉取）
+models/
+data/faiss_index/
+
+# 测试与工具缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
